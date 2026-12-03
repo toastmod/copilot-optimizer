@@ -13,6 +13,7 @@ def request(flow: http.HTTPFlow):
     print(r)
     flow.request.content = json.dumps(r).encode('utf8')
     
+    # TODO: Optionally process system prompt tags
     #     for tag_content in re.findall("<([a-zA-Z_][\\w.-]*)\\b[^>]*>([\\s\\S]*?)<\\/\\1>", context):
     #         f.write(str(tag_content).encode('utf8'))
     #         f.write('\n'.encode('utf8'))
