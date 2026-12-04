@@ -1,6 +1,6 @@
 # Optimizer for Local Copilot Chat
 
-A script intercepts vscode's copilot chat using [mitmproxy](https://www.mitmproxy.org/) and mainly removes the large (350+ line) system prompt.
+A script that intercepts vscode's copilot chat using [mitmproxy](https://www.mitmproxy.org/) and mainly removes the large (350+ line) system prompt.
 
 This was made for my llama server, but can be used with any server that supports the Chat Completions API.
 
